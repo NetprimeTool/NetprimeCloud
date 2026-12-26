@@ -1,0 +1,24 @@
+# Dependencies
+node_modules/
+
+# Environment variables (contains real secrets — never commit)
+.env
+.env.local
+.env.*.local
+
+# Local database (contains real user/session/file data — never commit)
+backend/tgdrive.json
+
+# Build output
+frontend/dist/
+frontend/build/
+
+# Logs
+*.log
+npm-debug.log*
+
+# OS/editor junk
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
